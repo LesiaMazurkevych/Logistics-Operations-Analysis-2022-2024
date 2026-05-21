@@ -33,6 +33,8 @@ An end-to-end data analytics project analyzing logistics operations data: route 
 
 [Logistics Operations Analysis 2022–2024 — Tableau Public](https://public.tableau.com/app/profile/lesia.maz/viz/Logisticproject/LogisticsOperationsAnalysis20222024)
 
+![Dashboard Preview](outputs/dashboard_preview.png)
+
 ## Project Structure
 
 ```
